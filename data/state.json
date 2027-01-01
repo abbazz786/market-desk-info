@@ -1,0 +1,16 @@
+{
+ "day": "2027-01-01",
+ "moves": {
+  "bitcoin": 0,
+  "ethereum": 0,
+  "solana": 0,
+  "ripple": 0,
+  "binancecoin": 0,
+  "pax-gold": 0
+ },
+ "dates_sent": [],
+ "morning_sent": null,
+ "mood_zone": "fear",
+ "spy_hist": [],
+ "spy_hist_day": null
+}
