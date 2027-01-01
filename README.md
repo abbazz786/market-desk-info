@@ -18,6 +18,18 @@ GitHub runs a check every 15 minutes, updates the website and sends Telegram ale
 
 Nothing here is financial advice.
 
+## Telegram commands
+Send these to your bot any time:
+
+| Command | What you get |
+|---|---|
+| `/price` | Shares, crypto, gold and the pound now |
+| `/mood` | Market mood (0–100) and what's driving it |
+| `/next` | The next big dates |
+| `/summary` | All of the above |
+
+The bot listens for about 12 minutes of every 15-minute run, so replies are usually instant. If GitHub starts a run late, a reply can take a few minutes. It only answers the owner's chat.
+
 ## Setup (about 10 minutes, all free)
 
 ### 1. Make a Telegram bot

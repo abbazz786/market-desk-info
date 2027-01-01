@@ -20,7 +20,7 @@ concurrency:
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 16
     steps:
       - uses: actions/checkout@v4
 
@@ -49,3 +49,11 @@ jobs:
           git diff --cached --quiet || git commit -m "Update market data" -q
           git pull --rebase -q || true
           git push -q || true
+
+      - name: Answer Telegram commands (/price /mood /next /summary)
+        if: ${{ inputs.test != true }}
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          BOT_LISTEN_SECONDS: "720"
+        run: python scripts/bot.py
