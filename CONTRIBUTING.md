@@ -4,7 +4,7 @@ Thanks for helping! Anyone can suggest changes.
 
 ## Easy ways to help
 - **Report a problem:** open an Issue → "Bug report".
-- **Suggest an idea:** open an Issue → "Feature idea", or start a chat in Discussions.
+- **Suggest an idea:** open an Issue → "Feature idea".
 - **Add next year's dates:** add Fed, Bank of England, US/UK inflation and jobs dates to `data/events.json`. Please include the official source link in your pull request.
 - **Add a market:** add a coin (CoinGecko id) or stock (symbol) to `config.json`.
 - **Improve the website:** everything is in `index.html`, with no build step.
