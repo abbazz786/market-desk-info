@@ -136,9 +136,16 @@ def help_text():
 def handle(msg):
     chat_id = str(msg.get("chat", {}).get("id", ""))
     text = (msg.get("text") or "").strip().lower()
-    if not text.startswith("/"):
+    if not text:
         return
-    cmd = text.split()[0].split("@")[0][1:]
+    if text.startswith("/"):
+        cmd = text.split()[0].split("@")[0][1:]
+    else:  # plain words work too: "price", "morning summary", "what's the mood?"
+        words = text.replace("?", " ").replace(",", " ").split()
+        cmd = next((c for k, c in [("summary", "summary"), ("price", "price"), ("prices", "price"),
+                                   ("mood", "mood"), ("next", "next"), ("dates", "next"), ("date", "next"),
+                                   ("help", "help"), ("hi", "help"), ("hello", "help"), ("salam", "help")]
+                    if k in words), "unknown")
     if chat_id != OWNER:
         reply(chat_id, "This Market Desk bot is private. You can run your own free copy: " + REPO_URL)
         return
