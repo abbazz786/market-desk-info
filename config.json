@@ -1,0 +1,29 @@
+{
+  "_help": "Edit these numbers to change when you get alerts. move_pct = how big a 24-hour move (in %) sends an alert. Set any alert to false to turn it off.",
+  "alerts": {
+    "price_moves": true,
+    "big_dates": true,
+    "morning_summary": true,
+    "mood_extremes": true
+  },
+  "morning_summary_time_uk": "07:30",
+  "morning_summary_weekdays_only": true,
+  "big_dates_days_before": [5, 1],
+  "big_dates_importance": ["High"],
+  "mood_fear_below": 25,
+  "mood_greed_above": 75,
+  "stocks": [
+    {"symbol": "SPY", "name": "S&P 500 (SPY)", "move_pct": 1.5},
+    {"symbol": "QQQ", "name": "Nasdaq 100 (QQQ)", "move_pct": 2.0},
+    {"symbol": "EWU", "name": "UK shares (EWU)", "move_pct": 1.5},
+    {"symbol": "GBP/USD", "name": "Pound in dollars", "move_pct": 0.8}
+  ],
+  "coins": [
+    {"id": "bitcoin", "name": "Bitcoin", "move_pct": 5},
+    {"id": "ethereum", "name": "Ethereum", "move_pct": 6},
+    {"id": "solana", "name": "Solana", "move_pct": 8},
+    {"id": "ripple", "name": "XRP", "move_pct": 8},
+    {"id": "binancecoin", "name": "BNB", "move_pct": 7},
+    {"id": "pax-gold", "name": "Gold (PAX Gold)", "move_pct": 2}
+  ]
+}

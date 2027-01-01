@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Market Desk</title>
+<meta name="description" content="Market Desk: UK and US shares, crypto, gold and the pound, with market mood, coming dates and Telegram alerts. Updates every 15 minutes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#101418);--ink:light-dark(#101418,#eef1f4);--mute:light-dark(#5b6670,#9aa6b2);--line:light-dark(#e4e8ec,#26303a);--panel:light-dark(#f6f8fa,#161c22);--slab:#ffd84a;--up:light-dark(#127a3a,#4ade80);--down:light-dark(#b42318,#f87171)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-weight:800;line-height:1.1;margin:0}h2{font-size:clamp(22px,3vw,28px);margin-bottom:6px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 18px}section{padding:32px 0;border-top:1px solid var(--line)}
+.mute{color:var(--mute)}.small{font-size:13px}.up{color:var(--up);font-weight:700}.down{color:var(--down);font-weight:700}
+a{color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>.bar{background:var(--ink);color:var(--bg);font-size:13px;padding:8px 0}.bar b{color:var(--slab)}</style>
+<div class="bar"><div class="wrap"><b>Market Desk</b> · <span id="upd">Loading the latest prices…</span></div></div>
+
+<style>.hero{padding:36px 0 28px}.grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:center}@media(max-width:800px){.grid{grid-template-columns:minmax(0,1fr)}}
+.hero h1{font-size:clamp(30px,5vw,50px);max-width:18ch;margin:8px 0 14px}
+.slab{background:var(--slab);color:#101418;padding:24px;border-radius:6px}.big{font-size:clamp(56px,9vw,88px);font-weight:800;line-height:1}
+.parts{list-style:none;padding:0;margin:12px 0 0;display:grid;gap:6px}.parts li{display:grid;grid-template-columns:minmax(0,1fr) 90px 30px;gap:8px;align-items:center;font-size:13px}.meter{height:8px;background:rgba(16,20,24,.15);border-radius:4px;overflow:hidden}.meter i{display:block;height:100%;background:#101418}</style>
+<header class="hero"><div class="wrap grid">
+<div><p class="mute small">UK &amp; US shares, crypto, gold and the pound · updates every 15 minutes</p>
+<h1 id="headline">Today's markets at a glance</h1>
+<p id="sub" class="mute"></p></div>
+<div class="slab"><div class="small" style="font-weight:700">Market mood</div><div class="big" id="score">–</div><div id="label" style="font-weight:800;font-size:20px"></div><ul class="parts" id="parts"></ul>
+<p class="small" style="margin:10px 0 0">0 = extreme fear, 100 = extreme greed.</p></div>
+</div></header>
+
+<style>.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}.tile{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:14px}.tile .p{font-size:24px;font-weight:800}.spark{width:100%;height:38px;display:block;margin-top:6px}</style>
+<section><div class="wrap"><h2>Prices</h2><p class="mute small">Change over the last 24 hours (shares: since the previous close).</p><div class="tiles" id="tiles"></div><p class="small mute" id="nokey" hidden>Stock prices appear once a Twelve Data key is added to the repo's secrets.</p></div></section>
+
+<style>table{width:100%;border-collapse:collapse}th{font-size:13px;color:var(--mute);text-align:left;font-weight:600;padding:6px 8px;border-bottom:1px solid var(--line)}td{padding:9px 8px;border-bottom:1px solid var(--line);vertical-align:top}</style>
+<section><div class="wrap"><h2>Coming up</h2><p class="mute small">Dates that move markets, in UK time. Telegram alerts go out 5 days and 1 day before the big ones.</p>
+<div style="overflow-x:auto"><table><thead><tr><th>Date</th><th>UK time</th><th>Event</th><th>Why it matters</th></tr></thead><tbody id="cal"></tbody></table></div></div></section>
+
+<style>.log{list-style:none;padding:0;margin:0}.log li{padding:10px 0;border-bottom:1px solid var(--line);white-space:pre-line}</style>
+<section><div class="wrap"><h2>Latest alerts</h2><p class="mute small">The most recent messages sent to Telegram.</p><ul class="log" id="log"><li class="mute">No alerts yet.</li></ul></div></section>
+
+<footer style="padding:28px 0 40px;border-top:1px solid var(--line)"><div class="wrap small mute">Prices from CoinGecko and Twelve Data. Dates from the Federal Reserve, Bank of England, US Bureau of Labor Statistics and UK Office for National Statistics. Nothing here is financial advice. <a href="demo.html">See the 14 December demo snapshot</a>.</div></footer>
+
+<script>
+{
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pct = v => `<span class="${v>0?'up':v<0?'down':''}">${v>0?'+':v<0?'−':''}${Math.abs(v).toFixed(2)}%</span>`;
+const money = v => v >= 1 ? '$' + v.toLocaleString('en-GB',{minimumFractionDigits:2,maximumFractionDigits:2}) : '$' + v.toFixed(4);
+const dlab = s => { const [y,m,d] = s.split('-').map(Number); return new Date(y,m-1,d).toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'}); };
+function spark(v){
+  if(!v || v.length < 2) return '';
+  const lo = Math.min(...v), hi = Math.max(...v), r = hi - lo || 1;
+  const pts = v.map((x,i) => `${(i*158/(v.length-1)+1).toFixed(1)},${(36-(x-lo)/r*34).toFixed(1)}`).join(' ');
+  return `<svg class="spark" viewBox="0 0 160 38" preserveAspectRatio="none" aria-hidden="true"><polyline fill="none" stroke="var(${v[v.length-1]>=v[0]?'--up':'--down'})" stroke-width="1.6" points="${pts}"/></svg>`;
+}
+function render(d, log){
+  $('upd').textContent = 'Updated ' + d.updated_uk + ' UK time' + (d.errors && d.errors.length ? ' · some sources did not answer' : '');
+  const m = d.mood;
+  if(m){
+    $('score').textContent = Math.round(m.score); $('label').textContent = m.label;
+    $('parts').innerHTML = m.parts.map(([n,v]) => `<li><span>${esc(n)}</span><span class="meter"><i style="width:${Math.round(v)}%"></i></span><b>${Math.round(v)}</b></li>`).join('');
+    $('headline').textContent = 'Market mood today: ' + m.label.toLowerCase();
+  }
+  const btc = d.coins.bitcoin, spy = d.stocks.SPY;
+  $('sub').textContent = [spy && `S&P 500 fund ${money(spy.price)}`, btc && `Bitcoin ${money(btc.price)}`, d.global && d.global.chg_24h != null && `whole crypto market ${d.global.chg_24h>0?'+':''}${d.global.chg_24h.toFixed(1)}% in 24 hours`].filter(Boolean).join(' · ');
+  const rows = [...Object.entries(d.stocks), ...Object.entries(d.coins)];
+  $('tiles').innerHTML = rows.map(([k,q]) => `<div class="tile"><div class="mute small">${esc(d.names[k] || k)}</div><div class="p">${esc(money(q.price))}</div><div class="small">${pct(q.chg_24h)}</div>${spark(q.spark)}</div>`).join('');
+  $('nokey').hidden = !!d.has_stock_key;
+  $('cal').innerHTML = (d.upcoming || []).map(e => `<tr><td><b>${esc(dlab(e.date))}</b></td><td>${esc(e.time_uk)}</td><td>${esc(e.title)}${e.importance==='High'?' <span class="down small">High</span>':''}</td><td class="small mute">${esc(e.why)}</td></tr>`).join('');
+  if(log && log.length) $('log').innerHTML = log.slice().reverse().slice(0,10).map(a => `<li><span class="small mute">${esc(a.time)}</span>\n${esc(a.text.replace(/<[^>]+>/g,''))}</li>`).join('');
+}
+async function load(){
+  try{
+    const t = Date.now();
+    const [d, log] = await Promise.all([
+      fetch('data/latest.json?t=' + t).then(r => r.json()),
+      fetch('data/alerts_log.json?t=' + t).then(r => r.ok ? r.json() : []).catch(() => [])
+    ]);
+    render(d, log);
+  }catch(e){ $('upd').textContent = 'Prices not available yet. The first update runs within 15 minutes of setup.'; }
+}
+load(); setInterval(() => { if(!document.hidden) load(); }, 5*60*1000);
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,442 @@
+[
+ {
+  "date": "2026-12-04",
+  "time_uk": "13:30",
+  "title": "US jobs report for November 2026",
+  "kind": "Jobs",
+  "region": "US",
+  "importance": "High",
+  "why": "How many jobs the US added and the unemployment rate. Very strong numbers can mean rates stay high; very weak ones raise fears of a slowdown. Expect big swings in the first minutes.",
+  "id": "2026-12-04-0"
+ },
+ {
+  "date": "2026-12-09",
+  "time_uk": "19:00",
+  "title": "US Fed interest rate decision",
+  "kind": "Interest rates",
+  "region": "US",
+  "importance": "High",
+  "why": "The Federal Reserve sets the US interest rate. A cut or a hint of one usually lifts shares and crypto; a hold when cuts were expected, or a rise, usually hits them. The Fed chair's press conference 30 minutes later often moves markets more than the decision.",
+  "id": "2026-12-09-1"
+ },
+ {
+  "date": "2026-12-10",
+  "time_uk": "13:30",
+  "title": "US inflation (CPI) for November 2026",
+  "kind": "Inflation",
+  "region": "US",
+  "importance": "High",
+  "why": "Shows how fast US prices are rising. Higher than expected makes rate cuts less likely and often knocks shares and crypto; lower than expected usually helps them.",
+  "id": "2026-12-10-2"
+ },
+ {
+  "date": "2026-12-17",
+  "time_uk": "12:00",
+  "title": "Bank of England interest rate decision",
+  "kind": "Interest rates",
+  "region": "UK",
+  "importance": "High",
+  "why": "The Bank of England sets UK interest rates. It moves the pound, UK bank and housebuilder shares, mortgage rates and the FTSE.",
+  "id": "2026-12-17-3"
+ },
+ {
+  "date": "2027-01-08",
+  "time_uk": "13:30",
+  "title": "US jobs report for December 2026",
+  "kind": "Jobs",
+  "region": "US",
+  "importance": "High",
+  "why": "How many jobs the US added and the unemployment rate. Very strong numbers can mean rates stay high; very weak ones raise fears of a slowdown. Expect big swings in the first minutes.",
+  "id": "2027-01-08-4"
+ },
+ {
+  "date": "2027-01-13",
+  "time_uk": "13:30",
+  "title": "US inflation (CPI) for December 2026",
+  "kind": "Inflation",
+  "region": "US",
+  "importance": "High",
+  "why": "Shows how fast US prices are rising. Higher than expected makes rate cuts less likely and often knocks shares and crypto; lower than expected usually helps them.",
+  "id": "2027-01-13-5"
+ },
+ {
+  "date": "2027-01-27",
+  "time_uk": "19:00",
+  "title": "US Fed interest rate decision",
+  "kind": "Interest rates",
+  "region": "US",
+  "importance": "High",
+  "why": "The Federal Reserve sets the US interest rate. A cut or a hint of one usually lifts shares and crypto; a hold when cuts were expected, or a rise, usually hits them. The Fed chair's press conference 30 minutes later often moves markets more than the decision.",
+  "id": "2027-01-27-6"
+ },
+ {
+  "date": "2027-02-04",
+  "time_uk": "12:00",
+  "title": "Bank of England interest rate decision + Monetary Policy Report",
+  "kind": "Interest rates",
+  "region": "UK",
+  "importance": "High",
+  "why": "The Bank of England sets UK interest rates. It moves the pound, UK bank and housebuilder shares, mortgage rates and the FTSE. It comes with the Bank's new forecasts for inflation and growth, so moves can be bigger.",
+  "id": "2027-02-04-7"
+ },
+ {
+  "date": "2027-02-05",
+  "time_uk": "13:30",
+  "title": "US jobs report for January 2027",
+  "kind": "Jobs",
+  "region": "US",
+  "importance": "High",
+  "why": "How many jobs the US added and the unemployment rate. Very strong numbers can mean rates stay high; very weak ones raise fears of a slowdown. Expect big swings in the first minutes.",
+  "id": "2027-02-05-8"
+ },
+ {
+  "date": "2027-02-11",
+  "time_uk": "13:30",
+  "title": "US inflation (CPI) for January 2027",
+  "kind": "Inflation",
+  "region": "US",
+  "importance": "High",
+  "why": "Shows how fast US prices are rising. Higher than expected makes rate cuts less likely and often knocks shares and crypto; lower than expected usually helps them.",
+  "id": "2027-02-11-9"
+ },
+ {
+  "date": "2027-03-05",
+  "time_uk": "13:30",
+  "title": "US jobs report for February 2027",
+  "kind": "Jobs",
+  "region": "US",
+  "importance": "High",
+  "why": "How many jobs the US added and the unemployment rate. Very strong numbers can mean rates stay high; very weak ones raise fears of a slowdown. Expect big swings in the first minutes.",
+  "id": "2027-03-05-10"
+ },
+ {
+  "date": "2027-03-10",
+  "time_uk": "13:30",
+  "title": "US inflation (CPI) for February 2027",
+  "kind": "Inflation",
+  "region": "US",
+  "importance": "High",
+  "why": "Shows how fast US prices are rising. Higher than expected makes rate cuts less likely and often knocks shares and crypto; lower than expected usually helps them.",
+  "id": "2027-03-10-11"
+ },
+ {
+  "date": "2027-03-17",
+  "time_uk": "18:00",
+  "title": "US Fed interest rate decision",
+  "kind": "Interest rates",
+  "region": "US",
+  "importance": "High",
+  "why": "The Federal Reserve sets the US interest rate. A cut or a hint of one usually lifts shares and crypto; a hold when cuts were expected, or a rise, usually hits them. The Fed chair's press conference 30 minutes later often moves markets more than the decision.",
+  "id": "2027-03-17-12"
+ },
+ {
+  "date": "2027-03-18",
+  "time_uk": "12:00",
+  "title": "Bank of England interest rate decision",
+  "kind": "Interest rates",
+  "region": "UK",
+  "importance": "High",
+  "why": "The Bank of England sets UK interest rates. It moves the pound, UK bank and housebuilder shares, mortgage rates and the FTSE.",
+  "id": "2027-03-18-13"
+ },
+ {
+  "date": "2027-04-02",
+  "time_uk": "13:30",
+  "title": "US jobs report for March 2027",
+  "kind": "Jobs",
+  "region": "US",
+  "importance": "High",
+  "why": "How many jobs the US added and the unemployment rate. Very strong numbers can mean rates stay high; very weak ones raise fears of a slowdown. Expect big swings in the first minutes.",
+  "id": "2027-04-02-14"
+ },
+ {
+  "date": "2027-04-13",
+  "time_uk": "13:30",
+  "title": "US inflation (CPI) for March 2027",
+  "kind": "Inflation",
+  "region": "US",
+  "importance": "High",
+  "why": "Shows how fast US prices are rising. Higher than expected makes rate cuts less likely and often knocks shares and crypto; lower than expected usually helps them.",
+  "id": "2027-04-13-15"
+ },
+ {
+  "date": "2027-04-28",
+  "time_uk": "19:00",
+  "title": "US Fed interest rate decision",
+  "kind": "Interest rates",
+  "region": "US",
+  "importance": "High",
+  "why": "The Federal Reserve sets the US interest rate. A cut or a hint of one usually lifts shares and crypto; a hold when cuts were expected, or a rise, usually hits them. The Fed chair's press conference 30 minutes later often moves markets more than the decision.",
+  "id": "2027-04-28-16"
+ },
+ {
+  "date": "2027-04-29",
+  "time_uk": "12:00",
+  "title": "Bank of England interest rate decision + Monetary Policy Report",
+  "kind": "Interest rates",
+  "region": "UK",
+  "importance": "High",
+  "why": "The Bank of England sets UK interest rates. It moves the pound, UK bank and housebuilder shares, mortgage rates and the FTSE. It comes with the Bank's new forecasts for inflation and growth, so moves can be bigger.",
+  "id": "2027-04-29-17"
+ },
+ {
+  "date": "2027-05-07",
+  "time_uk": "13:30",
+  "title": "US jobs report for April 2027",
+  "kind": "Jobs",
+  "region": "US",
+  "importance": "High",
+  "why": "How many jobs the US added and the unemployment rate. Very strong numbers can mean rates stay high; very weak ones raise fears of a slowdown. Expect big swings in the first minutes.",
+  "id": "2027-05-07-18"
+ },
+ {
+  "date": "2027-05-12",
+  "time_uk": "13:30",
+  "title": "US inflation (CPI) for April 2027",
+  "kind": "Inflation",
+  "region": "US",
+  "importance": "High",
+  "why": "Shows how fast US prices are rising. Higher than expected makes rate cuts less likely and often knocks shares and crypto; lower than expected usually helps them.",
+  "id": "2027-05-12-19"
+ },
+ {
+  "date": "2027-06-04",
+  "time_uk": "13:30",
+  "title": "US jobs report for May 2027",
+  "kind": "Jobs",
+  "region": "US",
+  "importance": "High",
+  "why": "How many jobs the US added and the unemployment rate. Very strong numbers can mean rates stay high; very weak ones raise fears of a slowdown. Expect big swings in the first minutes.",
+  "id": "2027-06-04-20"
+ },
+ {
+  "date": "2027-06-09",
+  "time_uk": "19:00",
+  "title": "US Fed interest rate decision",
+  "kind": "Interest rates",
+  "region": "US",
+  "importance": "High",
+  "why": "The Federal Reserve sets the US interest rate. A cut or a hint of one usually lifts shares and crypto; a hold when cuts were expected, or a rise, usually hits them. The Fed chair's press conference 30 minutes later often moves markets more than the decision.",
+  "id": "2027-06-09-21"
+ },
+ {
+  "date": "2027-06-10",
+  "time_uk": "13:30",
+  "title": "US inflation (CPI) for May 2027",
+  "kind": "Inflation",
+  "region": "US",
+  "importance": "High",
+  "why": "Shows how fast US prices are rising. Higher than expected makes rate cuts less likely and often knocks shares and crypto; lower than expected usually helps them.",
+  "id": "2027-06-10-22"
+ },
+ {
+  "date": "2027-06-17",
+  "time_uk": "12:00",
+  "title": "Bank of England interest rate decision",
+  "kind": "Interest rates",
+  "region": "UK",
+  "importance": "High",
+  "why": "The Bank of England sets UK interest rates. It moves the pound, UK bank and housebuilder shares, mortgage rates and the FTSE.",
+  "id": "2027-06-17-23"
+ },
+ {
+  "date": "2027-07-02",
+  "time_uk": "13:30",
+  "title": "US jobs report for June 2027",
+  "kind": "Jobs",
+  "region": "US",
+  "importance": "High",
+  "why": "How many jobs the US added and the unemployment rate. Very strong numbers can mean rates stay high; very weak ones raise fears of a slowdown. Expect big swings in the first minutes.",
+  "id": "2027-07-02-24"
+ },
+ {
+  "date": "2027-07-14",
+  "time_uk": "13:30",
+  "title": "US inflation (CPI) for June 2027",
+  "kind": "Inflation",
+  "region": "US",
+  "importance": "High",
+  "why": "Shows how fast US prices are rising. Higher than expected makes rate cuts less likely and often knocks shares and crypto; lower than expected usually helps them.",
+  "id": "2027-07-14-25"
+ },
+ {
+  "date": "2027-07-28",
+  "time_uk": "19:00",
+  "title": "US Fed interest rate decision",
+  "kind": "Interest rates",
+  "region": "US",
+  "importance": "High",
+  "why": "The Federal Reserve sets the US interest rate. A cut or a hint of one usually lifts shares and crypto; a hold when cuts were expected, or a rise, usually hits them. The Fed chair's press conference 30 minutes later often moves markets more than the decision.",
+  "id": "2027-07-28-26"
+ },
+ {
+  "date": "2027-07-29",
+  "time_uk": "12:00",
+  "title": "Bank of England interest rate decision + Monetary Policy Report",
+  "kind": "Interest rates",
+  "region": "UK",
+  "importance": "High",
+  "why": "The Bank of England sets UK interest rates. It moves the pound, UK bank and housebuilder shares, mortgage rates and the FTSE. It comes with the Bank's new forecasts for inflation and growth, so moves can be bigger.",
+  "id": "2027-07-29-27"
+ },
+ {
+  "date": "2027-08-06",
+  "time_uk": "13:30",
+  "title": "US jobs report for July 2027",
+  "kind": "Jobs",
+  "region": "US",
+  "importance": "High",
+  "why": "How many jobs the US added and the unemployment rate. Very strong numbers can mean rates stay high; very weak ones raise fears of a slowdown. Expect big swings in the first minutes.",
+  "id": "2027-08-06-28"
+ },
+ {
+  "date": "2027-08-11",
+  "time_uk": "13:30",
+  "title": "US inflation (CPI) for July 2027",
+  "kind": "Inflation",
+  "region": "US",
+  "importance": "High",
+  "why": "Shows how fast US prices are rising. Higher than expected makes rate cuts less likely and often knocks shares and crypto; lower than expected usually helps them.",
+  "id": "2027-08-11-29"
+ },
+ {
+  "date": "2027-09-03",
+  "time_uk": "13:30",
+  "title": "US jobs report for August 2027",
+  "kind": "Jobs",
+  "region": "US",
+  "importance": "High",
+  "why": "How many jobs the US added and the unemployment rate. Very strong numbers can mean rates stay high; very weak ones raise fears of a slowdown. Expect big swings in the first minutes.",
+  "id": "2027-09-03-30"
+ },
+ {
+  "date": "2027-09-14",
+  "time_uk": "13:30",
+  "title": "US inflation (CPI) for August 2027",
+  "kind": "Inflation",
+  "region": "US",
+  "importance": "High",
+  "why": "Shows how fast US prices are rising. Higher than expected makes rate cuts less likely and often knocks shares and crypto; lower than expected usually helps them.",
+  "id": "2027-09-14-31"
+ },
+ {
+  "date": "2027-09-15",
+  "time_uk": "19:00",
+  "title": "US Fed interest rate decision",
+  "kind": "Interest rates",
+  "region": "US",
+  "importance": "High",
+  "why": "The Federal Reserve sets the US interest rate. A cut or a hint of one usually lifts shares and crypto; a hold when cuts were expected, or a rise, usually hits them. The Fed chair's press conference 30 minutes later often moves markets more than the decision.",
+  "id": "2027-09-15-32"
+ },
+ {
+  "date": "2027-09-16",
+  "time_uk": "12:00",
+  "title": "Bank of England interest rate decision",
+  "kind": "Interest rates",
+  "region": "UK",
+  "importance": "High",
+  "why": "The Bank of England sets UK interest rates. It moves the pound, UK bank and housebuilder shares, mortgage rates and the FTSE.",
+  "id": "2027-09-16-33"
+ },
+ {
+  "date": "2027-10-08",
+  "time_uk": "13:30",
+  "title": "US jobs report for September 2027",
+  "kind": "Jobs",
+  "region": "US",
+  "importance": "High",
+  "why": "How many jobs the US added and the unemployment rate. Very strong numbers can mean rates stay high; very weak ones raise fears of a slowdown. Expect big swings in the first minutes.",
+  "id": "2027-10-08-34"
+ },
+ {
+  "date": "2027-10-14",
+  "time_uk": "13:30",
+  "title": "US inflation (CPI) for September 2027",
+  "kind": "Inflation",
+  "region": "US",
+  "importance": "High",
+  "why": "Shows how fast US prices are rising. Higher than expected makes rate cuts less likely and often knocks shares and crypto; lower than expected usually helps them.",
+  "id": "2027-10-14-35"
+ },
+ {
+  "date": "2027-10-27",
+  "time_uk": "19:00",
+  "title": "US Fed strategy meeting (no rate decision)",
+  "kind": "Interest rates",
+  "region": "US",
+  "importance": "Low",
+  "why": "A Fed meeting set aside for discussing long-term strategy. No rate decision is planned, but comments afterwards can still move markets.",
+  "id": "2027-10-27-36"
+ },
+ {
+  "date": "2027-11-04",
+  "time_uk": "12:00",
+  "title": "Bank of England interest rate decision + Monetary Policy Report",
+  "kind": "Interest rates",
+  "region": "UK",
+  "importance": "High",
+  "why": "The Bank of England sets UK interest rates. It moves the pound, UK bank and housebuilder shares, mortgage rates and the FTSE. It comes with the Bank's new forecasts for inflation and growth, so moves can be bigger.",
+  "id": "2027-11-04-37"
+ },
+ {
+  "date": "2027-11-05",
+  "time_uk": "12:30",
+  "title": "US jobs report for October 2027",
+  "kind": "Jobs",
+  "region": "US",
+  "importance": "High",
+  "why": "How many jobs the US added and the unemployment rate. Very strong numbers can mean rates stay high; very weak ones raise fears of a slowdown. Expect big swings in the first minutes.",
+  "id": "2027-11-05-38"
+ },
+ {
+  "date": "2027-11-10",
+  "time_uk": "13:30",
+  "title": "US inflation (CPI) for October 2027",
+  "kind": "Inflation",
+  "region": "US",
+  "importance": "High",
+  "why": "Shows how fast US prices are rising. Higher than expected makes rate cuts less likely and often knocks shares and crypto; lower than expected usually helps them.",
+  "id": "2027-11-10-39"
+ },
+ {
+  "date": "2027-11-17",
+  "time_uk": "19:00",
+  "title": "US Fed interest rate decision",
+  "kind": "Interest rates",
+  "region": "US",
+  "importance": "High",
+  "why": "The Federal Reserve sets the US interest rate. A cut or a hint of one usually lifts shares and crypto; a hold when cuts were expected, or a rise, usually hits them. The Fed chair's press conference 30 minutes later often moves markets more than the decision.",
+  "id": "2027-11-17-40"
+ },
+ {
+  "date": "2027-12-03",
+  "time_uk": "13:30",
+  "title": "US jobs report for November 2027",
+  "kind": "Jobs",
+  "region": "US",
+  "importance": "High",
+  "why": "How many jobs the US added and the unemployment rate. Very strong numbers can mean rates stay high; very weak ones raise fears of a slowdown. Expect big swings in the first minutes.",
+  "id": "2027-12-03-41"
+ },
+ {
+  "date": "2027-12-10",
+  "time_uk": "13:30",
+  "title": "US inflation (CPI) for November 2027",
+  "kind": "Inflation",
+  "region": "US",
+  "importance": "High",
+  "why": "Shows how fast US prices are rising. Higher than expected makes rate cuts less likely and often knocks shares and crypto; lower than expected usually helps them.",
+  "id": "2027-12-10-42"
+ },
+ {
+  "date": "2027-12-16",
+  "time_uk": "12:00",
+  "title": "Bank of England interest rate decision",
+  "kind": "Interest rates",
+  "region": "UK",
+  "importance": "High",
+  "why": "The Bank of England sets UK interest rates. It moves the pound, UK bank and housebuilder shares, mortgage rates and the FTSE.",
+  "id": "2027-12-16-43"
+ }
+]
