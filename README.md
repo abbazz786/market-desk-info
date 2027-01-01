@@ -1,5 +1,11 @@
 # Market Desk
 
+**🌐 Live site: https://abbazz786.github.io/market-desk-info/**
+
+Free, open-source market dashboard and Telegram alerts for UK & US shares, crypto, gold and the pound. Star ⭐ the repo if it's useful, and [contributions are welcome](CONTRIBUTING.md).
+
+**Want your own alerts?** Press **Fork** (top right), then follow the setup below with your own Telegram bot. Alerts go only to the person whose secrets are set, so forks never message anyone else.
+
 A free website and Telegram alert bot for UK & US shares, crypto, gold and the pound.
 GitHub runs a check every 15 minutes, updates the website and sends Telegram alerts for:
 
@@ -63,3 +69,6 @@ Dates live in `data/events.json` (Dec 2026 – Dec 2027). Add next year's dates 
 - `.github/workflows/alerts.yml`: runs the check every 15 minutes
 - `config.json`: your alert settings
 - `data/`: events, latest prices, alert history
+
+## Contributing
+Ideas, fixes and new dates are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md). Licence: MIT.
