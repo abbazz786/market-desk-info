@@ -1,7 +1,7 @@
 {
  "day": "2027-01-02",
  "moves": {
-  "bitcoin": 0,
+  "bitcoin": -1,
   "ethereum": 0,
   "solana": 0,
   "ripple": 0,
